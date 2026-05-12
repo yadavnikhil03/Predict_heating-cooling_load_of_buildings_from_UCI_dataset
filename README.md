@@ -33,20 +33,16 @@ The dataset used in this project is the **Energy Efficiency Data Set** from the 
 
 ### 1. Feature Importance
 This chart illustrates which architectural features have the most significant impact on energy load.
-*(Run the script to generate and insert `feature_importance.png` here)*
-![Feature Importance](feature_importance.png)
+<img width="1000" height="600" alt="Feature Importance" src="https://github.com/user-attachments/assets/42033835-0ad6-4959-99f3-4cacf626e815" />
 
 ### 2. Actual vs Predicted - Heating Load
-*(Run the script to generate and insert `heating_load.png` here)*
-![Heating Load](heating_load.png)
+<img width="600" height="600" alt="Heating Load" src="https://github.com/user-attachments/assets/89c4c447-46fb-4fab-b401-38dac43c55ad" />
 
 ### 3. Actual vs Predicted - Cooling Load
-*(Run the script to generate and insert `cooling_load.png` here)*
-![Cooling Load](cooling_load.png)
+<img width="600" height="600" alt="Cooling Load" src="https://github.com/user-attachments/assets/6b76477c-72f5-41ee-aeb4-614812a0967f" />
 
 ### 4. Correlation Heatmap
-*(Run the script to generate and insert `correlation_heatmap.png` here)*
-![Correlation Heatmap](correlation_heatmap.png)
+<img width="1000" height="800" alt="Correlation Heatmap" src="https://github.com/user-attachments/assets/53f63c71-5f11-4557-878c-1500daeb2e7c" />
 
 ## Getting Started
 
